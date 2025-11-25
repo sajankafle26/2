@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box p:first-child{ background: green;}
+        .box p:last-child{ background: lightblue;}
+        .box p:nth-child(2), .box p:nth-child(4){ background: orange;}
+        .box p:nth-child(odd){ text-transform: uppercase;}
+        .box p:nth-child(even){ text-decoration: underline;}
+        a:visited{ color: red;}
+        a:link{ color: orange;}
+        a:hover{ color: brown;}
+        a:active{ color: aqua;}
+        :root{
+            --a: #ff0000;
+            --s: 500px;
+        }
+        h1{
+            background: var(--a);
+            width: var(--s);
+            height: var(--s);
+        }
+        input:required{ border: 1px solid red;}
+        input:disabled{ color: yellow;}
+        input:read-only{ background: pink;}
+        input:checked{ width: 20px; height: 20px;}
+    </style>
+</head>
+
+<body>
+    <h3>Form</h3>
+    <input type="text" name="" id="" required>
+    <input type="text" name="" value="ok" readonly>
+    <input type="text" name="" value="ok" disabled>
+    <input type="checkbox" name="" id="">
+
+<h1>jbsdhjsdjhbd</h1>
+    <h2>Anchor tag</h2>
+    <a href="https://fb.com">Hello</a>    <a href="https://fddghjjgcfvgcf.com">Hello</a>
+
+    <h2>Pseudo Classes</h2>
+    <div class="box">
+        <p>Lorem ipsum dolor sit.</p>
+        <p>Lorem ipsum dolor sit.</p>
+        <p>Lorem ipsum dolor sit.</p>
+        <p>Lorem ipsum dolor sit.</p>
+        <p>Lorem ipsum dolor sit.</p>
+    </div>
+</body>
+
+</html>

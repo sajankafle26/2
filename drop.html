@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{ margin: 0; padding: 0; box-sizing: border-box;}
+        nav{ margin: 50px;}
+        nav ul{ list-style:none; display: flex;}
+        nav li { position: relative; padding: 10px;}
+        .dropdown{ display: none; position: absolute;}
+        .submenu{ display: none; position: absolute; top: 0; left: 50px;}
+        nav li:hover .dropdown{ display: block;}
+        .dropdown li:hover .submenu{ display: block;}
+    </style>
+</head>
+<body>
+    <nav> 
+        <ul>
+        <li>Home</li>
+        <li>Services
+            <ul class="dropdown">
+                <li>Web 
+                    <ul class="submenu">
+                        <li>Frontend</li>
+                        <li>Backend</li>
+                    </ul>
+                </li>
+                <li>App </li>
+            </ul>
+        </li>
+        </ul>
+    </nav>
+</body>
+</html>

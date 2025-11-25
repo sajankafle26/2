@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{ width: 300px; height: 300px; background-color: green; position: relative;}
+        img{ width: 100%; height: 100%;}
+        .demo{ background: #00000090; color: #fff; padding: 20px; position: absolute; bottom: 0; left: 0; display: none;}
+        .box:hover .demo{ display: block;}
+
+        *{ margin: 0; padding: 0; box-sizing: border-box;}
+        nav{ margin: 50px;}
+        nav ul{ list-style:none; display: flex; gap: 20px;}
+        nav ul ul{ display: none;}
+        nav li:hover ul{ display: block;}
+        .dd{ display: none; position: absolute; left: 100px; top: 0;}
+        .sub:hover .dd{ display: block;}
+    </style>
+</head>
+<body>
+    <div class="box">
+        <img src="https://broadwayinfosys.com/uploads/slider/176387336635868.jpeg" alt="">
+        <div class="demo">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+        </div>
+    </div>
+    <hr>
+    <nav>
+        <ul>
+            <li>Home</li>
+            <li>About Us 
+                <ul>
+                    <li class="sub">Mission
+                        <ul class="dd">
+                            <li>mmm</li>
+                        </ul>
+                    </li> 
+                    <li>Vission</li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+</body>
+</html>

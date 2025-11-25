@@ -1,0 +1,31 @@
+.box 
+{
+    height: 100vh;
+    background-color: skyblue;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJ9Db5WtT-GdWS_C4be_YNL_Oc9FCbWL6tVw&s);
+    background-repeat: no-repeat;
+    background-size: 100px auto;
+    background-position: right bottom;
+    background-attachment: fixed;
+}
+body 
+{
+    height: 1900px;
+}
+.box1 
+{
+    height: 50vh;
+    /* background-image: linear-gradient(red, green, yellow); */
+    background-image: linear-gradient(to left, red, green);
+}
+.box2 
+{
+    height: 90vh;
+    background-image: radial-gradient(lightgreen, green);
+}
+.box3
+{
+    height: 90vh;
+    background: linear-gradient(#ff000084, green), url(https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Cat_August_2010-4.jpg/1200px-Cat_August_2010-4.jpg);
+    background-size: 100px;
+}

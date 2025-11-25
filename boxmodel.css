@@ -1,0 +1,22 @@
+.box
+{
+    width: 300px;
+    background: skyblue;
+    text-align: justify;
+    padding: 40px 30px 50px;
+    margin: 40px 50px;
+    border: 2px dotted orange;
+    outline: 3px dotted blue;
+}
+.container 
+{
+    width: 1000px;
+    background: pink;
+    margin-left: auto;
+    margin-right: auto;
+    /* margin: 0 auto; */
+}
+header 
+{
+    background: lightgreen;
+}

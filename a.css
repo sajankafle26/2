@@ -1,0 +1,15 @@
+.box 
+{
+    width: 200px;
+    height: 200px;
+    background: skyblue;
+    border-width: 20px;
+    border-color: green;
+    border-style: dotted;
+    box-sizing: border-box;
+    outline-width:20px ;
+    outline-color: yellow;
+    outline-style: dashed;
+    border-radius: 130px 0 0 0;
+    /* border-radius: 100px; */
+}

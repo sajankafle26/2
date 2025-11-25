@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       .box p{ color: red; }   /* descendant selector */
+       .box > p { background: blue;}  /* child selector */
+       .box + p { text-decoration: underline;} /* adjacent sibling selector */
+       .box ~ p{ font-weight: bold;} /* general sibling selector */
+    </style>
+</head>
+<body>
+    Css Selector 
+    1. simple selector (element, class, id, universal)
+    2. combinator selector
+    3. pseudo selector
+    4. attribute selector
+
+    <div class="box">
+        <p>ram</p>
+        <p>sita</p>
+        <div class="child">
+            <p>rita</p>
+        </div>
+    </div>
+    <p>sajan</p> <p>sagar</p>
+</body>
+</html>

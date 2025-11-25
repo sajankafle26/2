@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        p::first-letter{ font-size: 55px;}
+        p::first-line{ background: skyblue;}
+        p::selection{ background: red; color: yellow;}
+        ::marker{ color: orange;}
+        input::placeholder{ color: blue;}
+        h1::before{ content: 'hi '; padding-right: 20px; color: red;} 
+        h1::after{ content: 'bye '; padding-left: 30px;}
+    </style>
+</head>
+<body>
+    Pseudo Element 
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Similique, quas. Cum quis officia eum vel velit sapiente. Eligendi quasi dignissimos illum, totam veniam vel rem perferendis ad sed id perspiciatis.</p>
+    <ul>
+        <li>Home</li>
+    </ul>
+    <input type="text" name="" placeholder="Enter F Name">
+    <h1>hello</h1>
+</body>
+</html>

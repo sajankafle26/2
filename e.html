@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        ul{ list-style: none; display: flex; gap: 20px;}
+        li{position: relative;}
+        li::after{ content: ''; width: 0%; height: 2px; background: red; position: absolute; left: 0; top: 100%; transition: 0.4s;}
+        li:hover::after{ width: 100%;}
+    </style>
+</head>
+
+<body>
+    <ul>
+        <li>Home</li>
+        <li>Home</li>
+        <li>Home</li>
+        <li>Home</li>
+        <li>Home</li>
+    </ul>
+</body>
+
+</html>

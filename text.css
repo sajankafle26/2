@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+CZ:wght@100..400&display=swap');
+.box 
+{
+    width: 200px;
+    background: pink;
+    text-align: left;
+    /* left right center justify */
+    text-decoration:line-through ;
+    /* underline overline line-through none*/
+    text-transform:capitalize ;
+    /* uppercase, lowercase, capitalize */
+    text-indent: 30px;
+    font-size: 20px;
+    font-weight: bold;
+    font-style: italic;
+    line-height: 30px;
+    letter-spacing: -2px;
+    word-spacing: 10px;
+    text-shadow: 0px 0px 2px red; /* x y blur color */
+    color: aqua;
+    box-shadow: 0 0 0 3px grey;/* x y blur spread color */
+      font-family: "Playwrite CZ", cursive;
+}
+
+a {
+    text-decoration: none;
+}
+.icon1 
+{
+    font-size: 55px; color: yellow;
+}
